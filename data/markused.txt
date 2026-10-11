@@ -1,0 +1,21 @@
+NB1: Hetkel teenuste andmed EPSG:3301-s, aga peaks projektiüleselt kokku leppima, mida tegelikult kasutame.
+
+NB2: Läti POI andmebaas väga tühi, ei kõlba kuhugi -> variant käsitsi otsima hakata või nt üheselt OSM andmetele üle minna (palju puhastamist, objektid geom. tüüpide / kategooriate vahel laiali ja sh mitte järjepidevalt (nt apteek võib olenevalt sisestajast olla nii 'amenity', 'healthcare' kui 'shop'). Rääkimata veel atribuuditabelite struktuurist).
+
+-------------------------
+
+ee_valga_linn : Valga linna ruumikuju. Andmete alla laadimise aeg: 21.09.2026. Allikas : https://www.kataster.ee/avaandmed/haldus-ja-asutusjaotuse-allalaadimine
+
+ee_valga_poi : Valga linna ja lähiümbruse (1 km) huviobjektid. 
+Andmete alla laadimise aeg: 11.10.2026. Allikas : https://metadata.geoportaal.ee/geonetwork/srv/est/catalog.search#/metadata/54c3b573-9b9a-4105-8704-10adf16ce3e6
+
+ee_valga_poi_joon : Valga linna ja lähiümbruse (1 km) joonekujul huviobjektid. 
+Andmete alla laadimise aeg : 11.10.2026. Allikas : https://metadata.geoportaal.ee/geonetwork/srv/est/catalog.search#/metadata/54c3b573-9b9a-4105-8704-10adf16ce3e6
+
+lv_valka_linn : Valka linna ruumikuju. Andmete alla laadimise aeg: 11.10.2026. Allikas : https://data.gov.lv/dati/lv/dataset/administratvo-teritoriju-un-teritoril-daljuma-vienbu-robeas
+
+lv_valka_poi : Valka linna ja lähiümbruse (1 km) huviobjektid. 
+Andmete alla laadimise aeg : 11.10.2026. Allikas : https://data.gov.lv/dati/lv/dataset/vietvrdu-datubze1
+
+poi_osm_naidis : Valka ning Valka linna ja lähiümbruse (1 km) OSM andmete näidis ('amenity', punktobjektid). Andmete alla laadimise aeg : 11.10.2026. Allikas : OpenStreetMap
+
