@@ -19,3 +19,12 @@ Andmete alla laadimise aeg : 11.10.2026. Allikas : https://data.gov.lv/dati/lv/d
 
 poi_osm_naidis : Valka ning Valka linna ja lähiümbruse (1 km) OSM andmete näidis ('amenity', punktobjektid). Andmete alla laadimise aeg : 11.10.2026. Allikas : OpenStreetMap
 
+ee_valga_hooned : Valga linna ja lähiümbruse (1 km) ETAK hooned rikastatud ehitisregistri tärkandmetega. Andmete alla laadimise aeg : 28.10.2026. Allikas : https://geoportaal.maaruum.ee/est/ruumiandmed/eesti-topograafia-andmekogu/laadi-etak-andmed-alla-p609.html
+
+ee_valga_asustatus : Valga linna korterelamute asustatus (Valga valla korterelamute uuring ja nende jätkusuutlikkuse analüüs Valga valla üldplaneeringu koostamiseks). Andmete alla laadimise aeg : 28.10.2026.
+Allikas : 
+https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Asutatus_alla_25/FeatureServer
+https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Austatus_25_50/FeatureServer
+https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Asustatus_51_75/FeatureServer
+https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Asustatud_üle_75/FeatureServer
+
