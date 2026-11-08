@@ -28,3 +28,6 @@ https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Austatus_25_5
 https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Asustatus_51_75/FeatureServer
 https://services6.arcgis.com/g7LXFpxtvI7NxxDn/arcgis/rest/services/Asustatud_üle_75/FeatureServer
 
+-------------------------
+
+teenused : alginfo ruumiloome rühmalt, parandatud ja edasi arendatud. obj - üksikud objektid, tp - üksikute objektide teeninduspiirkonnad, ks - kättesaadavus ehk iga teenuse kategooria kohta kaugus lähimani terves linnas.
